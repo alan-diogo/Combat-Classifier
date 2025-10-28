@@ -1,4 +1,5 @@
 # 🚀 Combat-Classifier
+*Um Projeto de NLP para Classificar Discussões de Esportes de Combate no Reddit*
 
 **Descrição:** Um modelo de Machine Learning para classificar discussões de esportes de combate no Reddit (UFC, MMA, Boxing e BJJ).
 
